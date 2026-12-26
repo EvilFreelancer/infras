@@ -1,0 +1,8 @@
+password_in_card: false
+mirror: box-path
+tags: []
+map:
+  output: network-map.html
+  title: Infras | Network map
+  brand: Infras
+  logo: IN

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Infras | Infrastructure assistant</title>
+  <desc id="desc">The sample request crosses a gateway and a reverse proxy before reaching the catalog.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".4"><stop stop-color="#0c192c"/><stop offset="1" stop-color="#102d40"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9adfe5" opacity=".17"/></pattern>
+    <g id="server" fill="#122438" stroke="currentColor" stroke-width="2.5"><rect x="-28" y="-24" width="56" height="20" rx="5"/><rect x="-28" y="4" width="56" height="20" rx="5"/><path d="M-18 -14h5m5 0h3m-13 28h5m5 0h3"/></g>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#sky)"/>
+  <rect x="450" width="740" height="300" fill="url(#grid)"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="56" y="72" fill="#65efd4" font-size="16" font-weight="bold" letter-spacing="3">INFRASTRUCTURE ASSISTANT</text>
+    <text x="48" y="176" fill="#fafcff" font-size="108" font-weight="bold" letter-spacing="-6">infras</text>
+    <text x="57" y="235" font-size="24" fill="#b9cbdf">Agentic DevOps in a Git repository</text>
+  </g>
+  <g transform="translate(0 145)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M540 0H1070" stroke="#65efd4" stroke-width="3"/>
+    <path d="M770 -6l7 6-7 6m190 -12 7 6-7 6" fill="none" stroke="#65efd4" stroke-width="3"/>
+    <circle cx="540" r="7" fill="#65efd4"/><circle cx="540" r="14" fill="none" stroke="#65efd4" opacity=".4"/>
+    <path d="M619 0l25-43h50l25 43-25 43h-50Z" fill="#122438" stroke="#65efd4" stroke-width="2"/>
+    <path d="M648 -9h39l-8 -8m12 26h-39l8 8" fill="none" stroke="#65efd4" stroke-width="3"/>
+    <g fill="#122438" stroke="#85caff" stroke-width="2"><rect x="815" y="-43" width="90" height="86" rx="16"/><rect x="1025" y="-43" width="90" height="86" rx="16"/></g>
+    <use href="#server" x="860" color="#85caff"/><use href="#server" x="1070" color="#85caff"/>
+    <g fill="#e2f2ff" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-size="18"><text x="669" y="85">border</text><text x="860" y="85">relay</text><text x="1070" y="85">catalog</text></g>
+    <g fill="#65efd4" font-family="DejaVu Sans Mono, monospace" text-anchor="middle" font-size="16"><text x="766" y="-21">:443</text><text x="964" y="-21">:8080</text></g>
+  </g>
+</svg>

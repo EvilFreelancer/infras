@@ -1,0 +1,2 @@
+# Preserve the literal output of the Docker runtime probe.
+.agents/skills/server-discovery/tests/fixtures/discover-sample.txt whitespace=-blank-at-eol

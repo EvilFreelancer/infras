@@ -1,0 +1,22 @@
+{
+  "gpu-server-setup": {
+    "source": "https://github.com/EvilFreelancer/gpu-server-setup",
+    "version": "0.5.0",
+    "commit": "abb44c6b447f08cfb0a5cd7df8068981a8a4644f"
+  },
+  "server-discovery": {
+    "source": "https://github.com/EvilFreelancer/server-discovery",
+    "version": "0.1.1",
+    "commit": "e7eb97a910dc53e569bc93d3aaa00cea07fb9671"
+  },
+  "server-healthcheck": {
+    "source": "https://github.com/EvilFreelancer/server-healthcheck",
+    "version": "0.1.0",
+    "commit": "d911f31b0e4bd5ef6809363e91d7fd605db8f335"
+  },
+  "server-onboarding": {
+    "source": "https://github.com/EvilFreelancer/server-onboarding",
+    "version": "0.2.0",
+    "commit": "9cacd3bdafc00c52ed16133289e16962666f9a4a"
+  }
+}
